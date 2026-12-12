@@ -105,6 +105,17 @@ Open-source container monitoring and telemetry projects give SREs and platform t
 
 ---
 
+## 💖 Support
+
+Thank you for checking out **Awesome Container & Microservices Monitoring**! If this curated list helped you evaluate observability tools or build a better monitoring stack, please consider:
+
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new projects or pricing updates
+- 📢 **Sharing** it with your SRE, DevOps, and platform engineering peers
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates
+
+---
+
 ## ⭐ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Container-Microservices-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Container-Microservices-Monitoring&type=date&legend=top-left)
 
