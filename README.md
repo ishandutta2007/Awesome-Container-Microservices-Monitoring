@@ -24,20 +24,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 The container monitoring space is dominated by open-source tooling, with commercial SaaS platforms typically building on the same primitives. Notable commercial options include:
 
-- **[Dynatrace](https://www.dynatrace.com/)**  
-  Enterprise observability with **$0.01/memory-GiB-hour** pricing. Full-stack monitoring with Grail, Smartscape, and AI-powered root cause analysis. Positioned for large organizations wanting managed observability without operating their own stack.
-
-- **[Datadog](https://www.datadoghq.com/)**  
-  Full-stack observability with APM, infrastructure, and log management. **APM: $31/host/month** (annual); indexed spans **$1.70/million** beyond included allotment. Positioned for teams wanting a unified SaaS platform with broad integrations.
-
-- **[New Relic](https://newrelic.com/)**  
-  Usage-based observability with a **permanent free tier: 100 GB ingest/month**. Beyond free: **$0.40/GB ingest**. Positioned for teams wanting a genuine free tier before committing.
-
-- **[Sysdig](https://sysdig.com/)**  
-  Cloud-native security and monitoring with runtime threat detection and CSPM. **AWS Marketplace: $72/host/month** (20-host minimum). Positioned for teams wanting security and monitoring in one agent.
-
-- **[Groundcover](https://www.groundcover.com/)**  
-  eBPF-based observability with a **free tier** available. Positioned as a modern, lightweight alternative to agent-heavy platforms.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Dynatrace](https://www.dynatrace.com/)** | Full-stack monitoring with Grail, Smartscape, and AI-powered root cause analysis for large organizations wanting managed observability. | Foundation & Discovery from **$7/host/mo** ($0.01/host-hr); Infrastructure from **$29/host/mo**; Full-Stack from **$58/8 GiB host/mo** ($0.01/memory-GiB-hr); Logs ~$0.20/GiB | **15-day free trial** with full-featured access and sandbox allowances on host hours, logs, and synthetic checks (data retained 30 days post-trial; no permanent free tier) |
+| **[Datadog](https://www.datadoghq.com/)** | Full-stack observability with APM, infrastructure, and log management with broad integrations. | Infrastructure Pro from **$15/host/mo** (annual) or $18/host/mo (on-demand); APM from **$31/host/mo**; Logs from **$0.10/GB** ingested | **Permanent free tier:** up to **5 basic hosts** with **1-day metric retention** (excludes APM, logs, RUM, and security); plus a **14-day full-platform free trial** |
+| **[New Relic](https://newrelic.com/)** | Usage-based full-stack observability platform with APM, infrastructure, logs, and digital experience monitoring. | **$0.40/GB** data ingest beyond free 100 GB ($0.60/GB Data Plus); Standard edition from **$10/first full platform user** (Core users $49/mo) | **Permanent free tier:** **100 GB/month** data ingest, **1 full platform user**, unlimited basic users, **500 synthetic checks/month**, and 8-day retention |
+| **[Sysdig](https://sysdig.com/)** | Cloud-native security and monitoring with runtime threat detection, CNAPP, and CSPM in one agent. | AWS Marketplace from **$72/host/mo** (20-host minimum); entry estimates from **~$20/mo** | **14-day to 30-day free trial** for evaluating Sysdig Secure/Monitor (no permanent free tier) |
+| **[Groundcover](https://www.groundcover.com/)** | eBPF-based, Bring-Your-Own-Cloud (BYOC) observability platform as a lightweight alternative to agent-heavy platforms. | Pro plan from **$30/host/mo** (annual); Enterprise from **$35+/host/mo** | **Permanent free tier:** **unlimited hosts and team seats**, **12-hour data retention**, and community Slack support (starts with a **14-day full-feature trial**) |
 
 ## Open-Source GitHub Projects
 
