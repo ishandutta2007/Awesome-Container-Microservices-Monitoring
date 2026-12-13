@@ -52,7 +52,7 @@ Commercial SaaS platforms build on cloud-native telemetry primitives to offer ma
 
 ## 🔓 Open-Source GitHub Projects
 
-Open-source container monitoring and telemetry projects give SREs and platform teams full data sovereignty and predictable infrastructure costs. Sorted descending by **GitHub Stars**:
+Open-source container monitoring and telemetry projects give SREs and platform teams full data sovereignty and predictable infrastructure costs. Sorted descending by **GitHub_Stars**:
 
 - **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="Netdata Stars"/></a>  
   **Real-time, distributed full-stack observability with built-in ML.** **GPL v3+** for the Agent. Collects per-second metrics, logs, and OpenTelemetry traces at the edge with ML anomaly detection on every metric and extreme cardinality protection. Scales to 100,000+ nodes without centralizing data.
@@ -98,7 +98,7 @@ Open-source container monitoring and telemetry projects give SREs and platform t
 
 1. Fork the repository.
 2. Add or update entries in `README.md` (follow the existing table/list format).
-3. Include: name, link, concise description, and pricing/star badge details.
+3. Include: name, link, concise description, and pricing/Stars_Badge details.
 4. Submit a Pull Request with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
